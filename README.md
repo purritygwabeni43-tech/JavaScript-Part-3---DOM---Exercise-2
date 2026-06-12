@@ -1,1 +1,1 @@
-# JavaScript-Part-3---DOM---Exercise-2
+# JavaScript-Part-3---DOM---Exercise-1
